@@ -28,6 +28,4 @@ node server.js
 npm run dev
 ```
 ### 4. Доступ 
-```bash
 http://localhost:5173
-```
