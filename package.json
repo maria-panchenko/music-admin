@@ -1,0 +1,36 @@
+{
+  "name": "music-admin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "mock": "json-server --watch db.json --port 3001",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server.js",
+    "format": "prettier --write --experimental-cli src/"
+  },
+  "dependencies": {
+    "axios": "^1.20.0",
+    "bcryptjs": "^3.0.3",
+    "chart.js": "^4.6.2",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pinia": "^4.0.3",
+    "vue": "^3.5.42",
+    "vue-chartjs": "^5.3.7",
+    "vue-router": "^5.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.8",
+    "json-server": "^1.0.0-beta.15",
+    "prettier": "3.9.6",
+    "vite": "^8.2.2",
+    "vite-plugin-vue-devtools": "^8.2.1"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.12.0"
+  }
+}
